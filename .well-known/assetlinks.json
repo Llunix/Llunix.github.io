@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.llunix.studioink",
+      "sha256_cert_fingerprints": [
+        "D5:84:81:00:7C:1C:D7:A9:24:9D:69:40:EF:13:49:9D:54:7F:3D:CD:ED:B8:0D:10:C0:6B:42:88:BC:EA:2B:DE"
+      ]
+    }
+  }
+]
